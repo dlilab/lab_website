@@ -1,0 +1,12 @@
+{{- /* Returns a "cite_given|cite_family" -> role lookup of all lab members.
+       Only entries with cite_given + cite_family in current.toml / past.toml are indexed. */ -}}
+{{- $labLookup := dict -}}
+{{- range $k, $p := (merge site.Data.people.current site.Data.people.past) -}}
+  {{- if and (isset $p "cite_given") (isset $p "cite_family") -}}
+    {{- $giv := lower $p.cite_given -}}
+    {{- range $cf := $p.cite_family -}}
+      {{- $labLookup = merge $labLookup (dict (printf "%s|%s" $giv (lower $cf)) $p.role) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $labLookup -}}

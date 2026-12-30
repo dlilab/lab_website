@@ -3,18 +3,27 @@
 <main id="content">
     <section class="container">
         {{ .Content }}
-        <div class="listing">
+        <div class="cards">
             {{ range .Paginator.Pages }}
-            <div class="itemResearch">
-                <img  class="headImage" src="{{.Page.Params.image}}" alt="" />
+            <div class="card card-research">
+                <img src="{{.Page.Params.image}}" alt="" />
                 <h2>{{.Title}}</h2>
                 <div class="summary">
                     {{.Summary | markdownify}}
                 </div>
-                <a href="{{ .RelPermalink }}">Read more</a>
+                <a class="button" href="{{ .RelPermalink }}">Read more</a>
             </div>
             {{ end }}
         </div>
+
+        {{ range $status, $heading := dict "current" "Current funding" "past" "Past funding" }}
+        <h2>{{ $heading }}</h2>
+        <ul>
+            {{ range where site.Data.grants.grant "status" $status }}
+            <li>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}. {{ .funder }}, {{ .years }}. {{ .role }}{{ with index . "with" }}, with {{ . }}{{ end }}.</li>
+            {{ end }}
+        </ul>
+        {{ end }}
     </section>
 </main>
 

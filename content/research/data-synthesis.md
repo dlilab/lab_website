@@ -3,6 +3,8 @@ title: Data synthesis
 image: /topics/global_map.png
 weight: 4
 papers:
+  - 10.1016/j.tree.2026.09.003
+  - 10.1038/s44284-025-00288-w
   - Li2020Changestaxonomicphylogenetic
   - Harrison2020Climateplantcommunity
   - Baiser2019Ecogeographicalrulesmacroecology

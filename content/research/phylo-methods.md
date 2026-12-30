@@ -3,8 +3,10 @@ title: Phylogenetic Methods for Ecological Research
 image: /topics/phylo.jpeg
 weight: 5
 papers:
-  - Li2017statisticalneedinclude
+  - li2023rtrees
+  - Li2020phyrpackagephylogenetic
   - Li2019commoncommunityphylogenetic
+  - Li2017statisticalneedinclude
   - Li2017Canfunctionaltraits
 Summary: All species share a common ancestor. Most evolutionally related species thus share many of the same traits. Ignore such relationships in ecological studies likely will result in avoidable errors. We are developing methods to facilitate the integration of phylogenies into ecological studies.
 ---

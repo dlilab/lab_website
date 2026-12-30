@@ -1,0 +1,5 @@
+{{- /* Usage: {{< photo "file.jpeg" >}}; the file must be listed in data/gallery.toml. */ -}}
+{{- $file := .Get 0 -}}
+{{- $hits := where site.Data.gallery.photo "file" $file -}}
+{{- if not $hits }}{{ errorf "%s: photo %q is not listed in data/gallery.toml" .Position $file }}{{ end -}}
+{{- range first 1 $hits }}{{ partial "photo.html" (dict "file" .file "alt" .alt "caption" .caption) }}{{ end -}}

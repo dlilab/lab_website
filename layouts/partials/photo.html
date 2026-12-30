@@ -1,0 +1,8 @@
+{{- /* Resized, linked lab photo. Args: file, alt, caption (optional), spec (Hugo image spec for the preview).
+       Only resized copies are published; the original stays in assets/gallery/. */ -}}
+{{- $src := resources.Get (printf "gallery/%s" .file) -}}
+{{- if not $src }}{{ errorf "Gallery photo not found: assets/gallery/%s" .file }}{{ else -}}
+{{- $full := $src.Fit "1600x1600 jpeg q82" -}}
+{{- $small := $src.Process (default "fit 1280x1280 jpeg q80" .spec) -}}
+<a class="photo" href="{{ $full.RelPermalink }}" data-caption="{{ .caption }}"><img src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" loading="lazy" alt="{{ .alt }}"></a>
+{{- end -}}

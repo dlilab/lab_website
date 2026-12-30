@@ -1,0 +1,17 @@
+<nav class="menu">
+  <input id="menu-check" type="checkbox" hidden/>
+  <label id="menu-label" for="menu-check" class="unselectable" hidden>
+    <span class="icon close-icon">✕</span>
+    <span class="icon open-icon">☰</span>
+    <span class="text">Menu</span>
+  </label>
+  <ul>
+  {{ $currentPage := . }}
+  {{ range (default .Site.Menus.main (index .Site.Menus ($.Scratch.Get "section"))) }}
+  {{- /* highlight the page itself, or its section when on a subpage (e.g. a research topic) */ -}}
+  {{ $active := or (eq .URL $currentPage.RelPermalink) (and (ne .URL "/") (strings.HasPrefix $currentPage.RelPermalink .URL)) }}
+  <li{{ if $active }} class="active"{{ end }}><a href="{{ .URL }}">{{ .Name }}</a></li>
+  {{ end }}
+  {{ partial "menu_extra.html" . }}
+  </ul>
+</nav>

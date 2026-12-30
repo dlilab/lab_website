@@ -4,7 +4,11 @@ date: '2022-03-07'
 ---
 
 ```{r, echo = FALSE, results = 'asis', warning=FALSE}
-cat(paste(readLines("https://raw.githubusercontent.com/dlilab/lab_Logistics/main/wiki.md")[-1], collapse = "\n"))
+x = readLines("https://raw.githubusercontent.com/dlilab/lab_Logistics/main/wiki.md")[-1]
+# split into "## " sections; leave out the server login details and any empty section
+s = split(x, cumsum(grepl("^## ", x)))
+s = Filter(function(i) !grepl("^## Lab server", i[1]) && any(nzchar(trimws(i[-1]))), s)
+cat(paste(unlist(s), collapse = "\n"))
 ```
 
 ----------

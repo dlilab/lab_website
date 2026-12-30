@@ -34,17 +34,21 @@ enableEmoji = true
     url = "/teaching/"
     weight = 5
 [[menu.main]]
+    name = "Gallery"
+    url = "/gallery/"
+    weight = 6
+[[menu.main]]
     name = "Join us"
     url = "/opportunities/"
-    weight = 6
+    weight = 7
 [[menu.main]]
     name = "Values"
     url = "/value/"
-    weight = 7
+    weight = 8
 [[menu.main]]
     name = "blog"
     url = "https://blog.dlilab.com/en/"
-    weight = 8
+    weight = 9
 
 
 [params]
@@ -52,7 +56,7 @@ enableEmoji = true
     footer = "&copy; [the Li lab](/) at [the UW-Madison](https://www.wisc.edu/) 2020 -"
     dateFormat = "2006/01/02"
     githubContentURL = "https://github.com/dlilab/lab_website/edit/master/content/"
-    googleAnalyticsID = "UA-175316934-1"
+    googleAnalyticsID = "G-2FWXY7DMWF"
     customJS = ["js/external-link.js", "js/alt-title.js", "js/header-link.js"]
 
   highlightjsVersion = "9.12.0"

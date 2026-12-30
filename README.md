@@ -25,12 +25,16 @@ content/          # Page content (Markdown)
   opportunities.md
 data/
   papers.json     # All publications (CSL JSON, exported from Zotero)
+  gallery.toml    # Lab photos: file, date, caption
+  grants.toml     # Research funding
   people/
     current.toml  # Current lab members
     past.toml     # Alumni
+assets/
+  gallery/        # Lab photos (resized by Hugo)
 static/
   mugshots/       # Profile photos (160×160 px recommended)
-  images/         # Lab photos and other images
+  images/         # Banner, logo and other images
   pdf/            # CVs and paper PDFs
 layouts/          # Hugo templates (override theme defaults)
 themes/hugo-ivy/  # Base theme (git submodule)
@@ -129,15 +133,39 @@ Display order on the People page: PI → Postdoc → Research Associate → PhD 
 
 ### Add a lab photo
 
-1. Place the image in `static/images/`.
-2. Add a `<div>` block in `layouts/people/list.html` before the closing `</main>`:
+1. Place the image in `assets/gallery/` (any size; Hugo makes the smaller web versions).
+2. Add an entry to `data/gallery.toml`:
 
-```html
-<div class="widerimg">
-  <img src="/images/your_photo.jpeg">
-  <p class="condensedlines">Caption text here.</p>
-</div>
+```toml
+[[photo]]
+  file = "your_photo.jpeg"
+  date = "2026-12-16"      # or "2026-12"
+  type = "group"           # group | social | event
+  alt = "Short description for screen readers"
+  caption = "Caption text here."
 ```
+
+The Gallery page groups photos by year automatically. The newest `group` photo is also shown on the People page.
+
+To show the same photo in a news item, add this on an indented line below the item in `content/_index.md`:
+
+```
+{{< photo "your_photo.jpeg" >}}
+```
+
+Clicking a photo added this way opens it in the pop-up viewer (`layouts/partials/lightbox.html`).
+
+---
+
+### Add or update a grant
+
+Edit `data/grants.toml`. Grants are listed at the bottom of the Research page; set `status` to `current` or `past`.
+
+---
+
+### Update the wiki
+
+The Wiki page is knitted from [`wiki.md` in lab_Logistics](https://github.com/dlilab/lab_Logistics/blob/main/wiki.md). Edit it there, then re-knit `content/wiki.Rmd` with blogdown. The "Lab server" section is left out of the website on purpose.
 
 ---
 
@@ -152,14 +180,14 @@ image: /topics/image.jpg
 weight: 7
 papers:
   - citationKey1
-  - citationKey2
+  - 10.1000/example.doi
 Summary: One paragraph summary of this research theme.
 ---
 
 Extended description (optional).
 ```
 
-Place the topic image in `static/topics/`. The `papers` list uses citation keys from `data/papers.json`.
+Place the topic image in `static/topics/`. Each item in `papers` is the `id` or `DOI` of an entry in `data/papers.json`; papers appear in the order listed (up to 5 is a good number).
 
 ---
 

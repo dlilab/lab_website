@@ -1,5 +1,645 @@
 [
 	{
+		"id": "http://zotero.org/users/1411594/items/8CLY54TV",
+		"type": "article-journal",
+		"abstract": "Flora-based phenological data (bloom periods compiled in floras, field guides and online botanical databases) are widely used in large-scale plant phenology research, yet their accuracy relative to direct observations has not been systematically evaluated. We compared flowering phenology derived from iNaturalist (>1.7 million observations, 537 species, 2015–2024) with expert-compiled bloom periods from the Lady Bird Johnson Wildflower Center across the contiguous United States and repeated the comparison for 126 species using the Jepson eFlora in California and three neighbouring states. Flora-based estimates differed significantly from observations for all four phenophases: on average, flora placed onset 13 days later, peak 12 days later and offset 6 days earlier than observations, yielding flowering durations 20 days shorter. These biases were robust to the coarse monthly resolution of flora records. Reliability was phenophase-specific: Peak flowering was captured best (predictive R2 = 0.70; root mean square error, RMSE ≈ 29 days), whereas onset and offset had larger errors (RMSE ≈ 41 and 44 days) and duration was poorly captured (R2 = 0.26). The regional comparison reproduced all directional biases, with larger discrepancies for onset, offset and duration. Contrary to expectation, species with larger geographic ranges showed smaller discrepancies, a pattern that persisted after controlling for observation effort in the national comparison; woody perennials exhibited the largest biases among growth forms. Flora-based data overestimated phylogenetic signal in flowering onset and peak timing relative to observation-based estimates. These biases are a predictable consequence of the original purpose of flora records as practical identification aids, not quantitative phenological databases. Our results are based on one national and one regional flora and on relatively common, well-observed species; other floras, particularly local or older ones, may differ in both accuracy and direction of bias. Practical implication: Studies using flora-based phenological data should interpret results cautiously, particularly for onset, offset and duration; peak timing is the most defensible use. More broadly, researchers should supplement or replace flora-based records with observation-based data from monitoring programs and community science platforms, which now provide species-level phenological estimates at large taxonomic and geographic scales.",
+		"container-title": "Ecological Solutions and Evidence",
+		"DOI": "10.1002/2688-8319.70383",
+		"ISSN": "2688-8319",
+		"issue": "4",
+		"language": "en",
+		"license": "© 2026 The Author(s). Ecological Solutions and Evidence published by John Wiley & Sons Ltd on behalf of British Ecological Society.",
+		"page": "e70383",
+		"source": "Wiley Online Library",
+		"title": "Flora-based phenological information is not a reliable proxy of actual observations",
+		"URL": "https://onlinelibrary.wiley.com/doi/abs/10.1002/2688-8319.70383",
+		"volume": "7",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Daijiang"
+			},
+			{
+				"family": "Guralnick",
+				"given": "Robert"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					8
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/1411594/items/ZQ9QKS3B",
+		"type": "article-journal",
+		"abstract": "Premise Herbarium specimens represent critical historical records of plant phenology, yet automating annotation of reproductive structures remains challenging given the diversity of floral morphologies, specimen age and quality, and image quality. Methods Here, we present a machine learning pipeline that uses an ensemble modeling approach to detect flowers on herbarium specimens and deliver these data to the phenology research community. After testing multiple strategies for generating training data, we found that in-house expert-curated annotations were essential for producing reliable results. Results Expert validation found that the modeling pipeline detected present floral structures with relatively strong accuracy but had moderately high false negative rates. Applying the ensemble to our filtered final image dataset of 22 million records resulted in 11.1 million records labeled with flowers present. However, only 2.9 million of these contained the complete metadata necessary for downstream phenology research, highlighting the need for full label digitization efforts. Discussion The dataset presented here represents a large compilation of historical herbarium-derived phenology records available as a resource for the phenology community. We end by demonstrating how integrating these machine-labeled records into Phenobase, a publicly available phenology database, expands taxonomic and temporal coverage for large-scale phenological analyses.",
+		"container-title": "Applications in Plant Sciences",
+		"DOI": "10.1002/aps3.70085",
+		"ISSN": "2168-0450",
+		"issue": "6",
+		"language": "en",
+		"license": "© 2026 The Author(s). Applications in Plant Sciences published by Wiley Periodicals LLC on behalf of Botanical Society of America.",
+		"page": "e70085",
+		"source": "Wiley Online Library",
+		"title": "Petal to the metal: The slow road to automating large-scale phenology labeling for herbarium specimens",
+		"title-short": "Petal to the metal",
+		"URL": "https://onlinelibrary.wiley.com/doi/abs/10.1002/aps3.70085",
+		"volume": "14",
+		"author": [
+			{
+				"family": "Grady",
+				"given": "Erin L."
+			},
+			{
+				"family": "LaFrance",
+				"given": "Raphael"
+			},
+			{
+				"family": "Li",
+				"given": "Daijiang"
+			},
+			{
+				"family": "Dinnage",
+				"given": "Russell"
+			},
+			{
+				"family": "Denny",
+				"given": "Ellen G."
+			},
+			{
+				"family": "Deck",
+				"given": "John"
+			},
+			{
+				"family": "Guralnick",
+				"given": "Robert P."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					18
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/1411594/items/GVPCJ9RA",
+		"type": "article-journal",
+		"abstract": "Biodiversity–ecosystem functioning (BEF) experiments seek to improve predictions of how biodiversity change affects ecosystem functioning. Bridging biodiversity change research with BEF experiments can accelerate these efforts. Diverse observational and experimental approaches for detecting and attributing biodiversity changes offer opportunities to re-analyze data from existing BEF experiments and design new ones. This integration helps us examine the effects of all biodiversity-change scenarios—species loss, gain, and turnover. We propose a mechanistic framework for experiments that manipulate both biodiversity and environmental conditions. The framework reveals how environment-driven biodiversity changes alter ecosystem functioning by identifying how species identity and interactions separately affect ecosystem functions. Integrating the fields of biodiversity change and BEF improves our understanding of the causes and functional consequences of biodiversity change.",
+		"container-title": "Trends in Ecology & Evolution",
+		"DOI": "10.1016/j.tree.2026.09.003",
+		"ISSN": "0169-5347",
+		"issue": "12",
+		"journalAbbreviation": "Trends in Ecology & Evolution",
+		"page": "1154-1166",
+		"source": "ScienceDirect",
+		"title": "Integrating long-term biodiversity change into biodiversity–ecosystem functioning studies",
+		"URL": "https://www.sciencedirect.com/science/article/pii/S0169534726002417",
+		"volume": "41",
+		"author": [
+			{
+				"family": "Chen",
+				"given": "Yuxin"
+			},
+			{
+				"family": "Allan",
+				"given": "Eric"
+			},
+			{
+				"family": "Bruelheide",
+				"given": "Helge"
+			},
+			{
+				"family": "Eisenhauer",
+				"given": "Nico"
+			},
+			{
+				"family": "Hoss",
+				"given": "Daniela"
+			},
+			{
+				"family": "Huang",
+				"given": "Yuanyuan"
+			},
+			{
+				"family": "Isbell",
+				"given": "Forest"
+			},
+			{
+				"family": "Li",
+				"given": "Daijiang"
+			},
+			{
+				"family": "Lin",
+				"given": "Ziyuan"
+			},
+			{
+				"family": "Pichon",
+				"given": "Noémie A."
+			},
+			{
+				"family": "Qiu",
+				"given": "Yue"
+			},
+			{
+				"family": "Roscher",
+				"given": "Christiane"
+			},
+			{
+				"family": "Schmid",
+				"given": "Bernhard"
+			},
+			{
+				"family": "Schmiedel",
+				"given": "Ute"
+			},
+			{
+				"family": "Staude",
+				"given": "Ingmar"
+			},
+			{
+				"family": "Su",
+				"given": "Liting"
+			},
+			{
+				"family": "Waller",
+				"given": "Donald M."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/1411594/items/CYDNISDJ",
+		"type": "article-journal",
+		"abstract": "Premise Plant phenology dictates many aspects of community function and ecosystem dynamics. Yet, global phenology data are still limited, especially in areas lacking monitoring programs. Here we present a new data resource, PhenoVision–Leaf, which extends a computer vision pipeline utilizing iNaturalist digital image vouchers to produce global-scale leaf phenophase data for deciduous woody genera. Methods We first discuss our implementation of a new human annotation framework for leaf phenology on iNaturalist, aligning with phenophase definitions used by the larger phenology community. We then showcase the use of 165,988 crowdsourced annotated records to train a Vision Transformer model with a two-stage regime to maximize precision across single- and multi-image records. This approach extends PhenoVision from scoring individual images to aggregating at the iNaturalist record level, better aligning with human annotation processes. Results Post-hoc validation showed high performance for detecting present green and colored leaves (>98% precision) and reasonable precision for breaking leaf buds (>87% precision). Applying PhenoVision–Leaf to over six million iNaturalist records yielded 5.6 million record-level phenology observations across 6500 species and 57 families, filling geographic and taxonomic gaps. Discussion These data, now accessible through the Phenobase web application, establish a foundation for near real-time monitoring of leaf phenology, supporting global-scale synthesis analyses.",
+		"container-title": "Applications in Plant Sciences",
+		"DOI": "10.1002/aps3.70067",
+		"ISSN": "2168-0450",
+		"issue": "5",
+		"language": "en",
+		"license": "© 2026 The Author(s). Applications in Plant Sciences published by Wiley Periodicals LLC on behalf of Botanical Society of America.",
+		"page": "e70067",
+		"source": "Wiley Online Library",
+		"title": "Turning a new leaf: PhenoVision provides leaf phenology data at the global scale",
+		"title-short": "Turning a new leaf",
+		"URL": "https://onlinelibrary.wiley.com/doi/abs/10.1002/aps3.70067",
+		"volume": "14",
+		"author": [
+			{
+				"family": "Grady",
+				"given": "Erin L."
+			},
+			{
+				"family": "Denny",
+				"given": "Ellen G."
+			},
+			{
+				"family": "Seltzer",
+				"given": "Carrie E."
+			},
+			{
+				"family": "Deck",
+				"given": "John"
+			},
+			{
+				"family": "Li",
+				"given": "Daijiang"
+			},
+			{
+				"family": "Dinnage",
+				"given": "Russell"
+			},
+			{
+				"family": "Guralnick",
+				"given": "Robert P."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/1411594/items/LSLSYMC5",
+		"type": "article-journal",
+		"abstract": "Current understanding of vegetation phenology patterns is focused on climatic triggers, yet intrinsic biological constraints, such as plant functional traits, could also help to explain phenological timing at broad spatial scales. Here we integrate satellite-derived phenology with community-weighted means of functional traits from 107,245 plots to evaluate how leaf economics, plant size and hydraulic traits influence growing season timing and duration across northern temperate ecosystems (23.5° N–66.5° N). Plant functional traits explain a meaningful fraction of spatial variation in phenology (cross-validated r = 0.53–0.57), with leaf economic and size-related traits primarily linked to start of season and end of season. Both strength and direction of trait–phenology relationships vary systematically across plant functional types and climate gradients, with contrasting associations between forests and open ecosystems (grasslands and shrublands), and systematic differences along temperature, precipitation and radiation gradients. These patterns suggest climate-dependent trade-offs between carbon gain, structural investment and hydraulic risk. Our results indicate that vegetation phenology is coordinated with multidimensional functional strategies, suggesting that incorporating trait-based mechanisms is essential for predicting ecosystem responses to global environmental change.",
+		"container-title": "Nature Ecology & Evolution",
+		"DOI": "10.1038/s41559-026-03252-6",
+		"ISSN": "2397-334X",
+		"journalAbbreviation": "Nat Ecol Evol",
+		"language": "en",
+		"license": "2026 The Author(s), under exclusive licence to Springer Nature Limited",
+		"page": "1-14",
+		"publisher": "Nature Publishing Group",
+		"source": "www.nature.com",
+		"title": "Climate shapes trait–phenology relationships across northern temperate plant communities",
+		"URL": "https://www.nature.com/articles/s41559-026-03252-6",
+		"author": [
+			{
+				"family": "Zhang",
+				"given": "Nan"
+			},
+			{
+				"family": "Zohner",
+				"given": "Constantin M."
+			},
+			{
+				"family": "Peñuelas",
+				"given": "Josep"
+			},
+			{
+				"family": "Svenning",
+				"given": "Jens-Christian"
+			},
+			{
+				"family": "Crowther",
+				"given": "Thomas"
+			},
+			{
+				"family": "Wu",
+				"given": "Jin"
+			},
+			{
+				"family": "Detto",
+				"given": "Matteo"
+			},
+			{
+				"family": "Zhao",
+				"given": "Yingyi"
+			},
+			{
+				"family": "Lenoir",
+				"given": "Jonathan"
+			},
+			{
+				"family": "Römermann",
+				"given": "Christine"
+			},
+			{
+				"family": "Martin",
+				"given": "Adam R."
+			},
+			{
+				"family": "Li",
+				"given": "Daijiang"
+			},
+			{
+				"family": "Meng",
+				"given": "Lin"
+			},
+			{
+				"family": "Yan",
+				"given": "Yulin"
+			},
+			{
+				"family": "Chen",
+				"given": "Lei"
+			},
+			{
+				"family": "Damasceno",
+				"given": "Gabriella"
+			},
+			{
+				"family": "Bruelheide",
+				"given": "Helge"
+			},
+			{
+				"family": "Reich",
+				"given": "Peter B."
+			},
+			{
+				"family": "Ciais",
+				"given": "Philippe"
+			},
+			{
+				"family": "Waller",
+				"given": "Donald M."
+			},
+			{
+				"family": "Kattge",
+				"given": "Jens"
+			},
+			{
+				"family": "Albert",
+				"given": "Loren P."
+			},
+			{
+				"family": "Tang",
+				"given": "Zhiyao"
+			},
+			{
+				"family": "Feng",
+				"given": "Yuhao"
+			},
+			{
+				"family": "Wang",
+				"given": "Jing"
+			},
+			{
+				"family": "Su",
+				"given": "Yanjun"
+			},
+			{
+				"family": "Gu",
+				"given": "Yating"
+			},
+			{
+				"family": "Chen",
+				"given": "Xiuzhi"
+			},
+			{
+				"family": "Fu",
+				"given": "Yongshuo H."
+			},
+			{
+				"family": "Wu",
+				"given": "Chaoyang"
+			},
+			{
+				"family": "Catford",
+				"given": "Jane A."
+			},
+			{
+				"family": "Van Meerbeek",
+				"given": "Koenraad"
+			},
+			{
+				"family": "Dolezal",
+				"given": "Jiri"
+			},
+			{
+				"family": "Sandel",
+				"given": "Brody"
+			},
+			{
+				"family": "Cavender-Bares",
+				"given": "Jeannine"
+			},
+			{
+				"family": "Yang",
+				"given": "Nan"
+			},
+			{
+				"family": "Wu",
+				"given": "Fengqi"
+			},
+			{
+				"family": "Guo",
+				"given": "Zhengfei"
+			},
+			{
+				"family": "Wu",
+				"given": "Shengbiao"
+			},
+			{
+				"family": "Altman",
+				"given": "Jan"
+			},
+			{
+				"family": "Arfin-Khan",
+				"given": "Mohammed A. S."
+			},
+			{
+				"family": "Attorre",
+				"given": "Fabio"
+			},
+			{
+				"family": "Biurrun",
+				"given": "Idoia"
+			},
+			{
+				"family": "Campetella",
+				"given": "Giandiego"
+			},
+			{
+				"family": "Chuluunkhuyag",
+				"given": "Oyundari"
+			},
+			{
+				"family": "Costa",
+				"given": "David Schellenberger"
+			},
+			{
+				"family": "Dengler",
+				"given": "Jürgen"
+			},
+			{
+				"family": "El-Sheikh",
+				"given": "Mohamed A."
+			},
+			{
+				"family": "Fontana",
+				"given": "Veronika"
+			},
+			{
+				"family": "Fratte",
+				"given": "Michele Dalle"
+			},
+			{
+				"family": "Gholizadeh",
+				"given": "Hamid"
+			},
+			{
+				"family": "Gonçalves",
+				"given": "Fernando"
+			},
+			{
+				"family": "González-Robles",
+				"given": "Ana"
+			},
+			{
+				"family": "Güler",
+				"given": "Behlül"
+			},
+			{
+				"family": "Hähn",
+				"given": "Georg J. A."
+			},
+			{
+				"family": "Hending",
+				"given": "Daniel"
+			},
+			{
+				"family": "Hérault",
+				"given": "Bruno"
+			},
+			{
+				"family": "Jansen",
+				"given": "Steven"
+			},
+			{
+				"family": "Jiménez-Alfaro",
+				"given": "Borja"
+			},
+			{
+				"family": "Kakinuma",
+				"given": "Kaoru"
+			},
+			{
+				"family": "Kepfer-Rojas",
+				"given": "Sebastian"
+			},
+			{
+				"family": "Khanina",
+				"given": "Larisa"
+			},
+			{
+				"family": "Kissling",
+				"given": "W. Daniel"
+			},
+			{
+				"family": "Liu",
+				"given": "Udayangani"
+			},
+			{
+				"family": "Lopatin",
+				"given": "Javier"
+			},
+			{
+				"family": "McCarthy",
+				"given": "James K."
+			},
+			{
+				"family": "Montesinos-Tubée",
+				"given": "Daniel B."
+			},
+			{
+				"family": "Mori",
+				"given": "Akira S."
+			},
+			{
+				"family": "Mukul",
+				"given": "Sharif A."
+			},
+			{
+				"family": "Naqinezhad",
+				"given": "Alireza"
+			},
+			{
+				"family": "Novakovskiy",
+				"given": "Alexander"
+			},
+			{
+				"family": "Pichon",
+				"given": "Noémie A."
+			},
+			{
+				"family": "Poschlod",
+				"given": "Peter"
+			},
+			{
+				"family": "Reczyńska",
+				"given": "Kamila"
+			},
+			{
+				"family": "Tarifa",
+				"given": "Rubén"
+			},
+			{
+				"family": "Sabatini",
+				"given": "Francesco Maria"
+			},
+			{
+				"family": "Świerkosz",
+				"given": "Krzysztof"
+			},
+			{
+				"family": "Świerszcz",
+				"given": "Sebastian"
+			},
+			{
+				"family": "Testolin",
+				"given": "Riccardo"
+			},
+			{
+				"family": "Thakur",
+				"given": "Dinesh"
+			},
+			{
+				"family": "Turtureanu",
+				"given": "Pavel Dan"
+			},
+			{
+				"family": "Wang",
+				"given": "Hua-Feng"
+			},
+			{
+				"family": "Yan",
+				"given": "Zhengbing"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					30
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					2
+				]
+			]
+		}
+	},
+	
+	{
 		"id": "http://zotero.org/users/1411594/items/BBKJEE5Y",
 		"type": "article-journal",
 		"abstract": "Aim Global climate change and increasing human disturbance are reshaping plant invasion patterns, yet it remains unclear how climate and disturbance interact to influence non-native plant diversity and how these effects are mediated by functional trait differences between native and non-native species. We aimed to quantify the joint and interactive effects of climate, human disturbance and trait differences on non-native plant diversity. Location Continental United States. Methods Using vegetation data from 47 terrestrial sites of the U.S. National Ecological Observatory Network (NEON), we analysed plot-level non-native plant diversity in relation to climatic gradients, human footprint index (HFP) and functional trait differences between co-occurring native and non-native species. Trait differences were quantified as plot-level contrasts in mean values of specific leaf area, plant height, leaf nitrogen content and seed mass, and were treated as explanatory variables rather than measures of diversity. Linear mixed-effects models were used to account for the hierarchical sampling design. Results Non-native plant diversity peaked at intermediate temperatures. Human disturbance altered moisture constraints on non-native plant diversity, reducing sensitivity to aridity gradients under high disturbance. Functional trait differences significantly mediated these patterns. In humid environments, disturbance favoured non-native species with relatively conservative traits (e.g., shorter height and lower specific leaf area), whereas in arid environments, non-native species with more acquisitive traits were more likely to establish. Main Conclusions Our results demonstrate that non-native plant diversity is shaped by context-dependent interactions among climate, human disturbance and functional trait differences between native and non-native species. By linking environmental gradients to trait-mediated invasion outcomes, this study provides trait-based insights into Darwin's naturalisation conundrum and improves predictions of plant invasions under ongoing global change.",

@@ -1,0 +1,38 @@
+{{- /* Pop-up viewer for every photo.html picture on the page; included by foot_custom.html. */ -}}
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img alt="">
+  <p></p>
+  <button type="button" data-step="-1" aria-label="Previous photo">&larr;</button>
+  <button type="button" data-step="0">Close</button>
+  <button type="button" data-step="1" aria-label="Next photo">&rarr;</button>
+</dialog>
+<script>
+(function () {
+  var links = Array.from(document.querySelectorAll('a.photo'));
+  var box = document.querySelector('.lightbox');
+  if (!links.length || !box.showModal) return; // old browsers: links simply open the photo
+  if (links.length < 2) box.querySelectorAll('[data-step="-1"], [data-step="1"]').forEach(function (b) { b.hidden = true; });
+  var img = box.querySelector('img'), text = box.querySelector('p'), current = 0;
+  function show(i) {
+    current = (i + links.length) % links.length;
+    img.src = links[current].href;
+    img.alt = links[current].querySelector('img').alt;
+    text.textContent = links[current].dataset.caption;
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); show(i); box.showModal();
+    });
+  });
+  box.addEventListener('click', function (e) {
+    if (e.target === box) return box.close();
+    var step = e.target.dataset.step;
+    if (step === '0') box.close(); else if (step) show(current + Number(step));
+  });
+  box.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+})();
+</script>

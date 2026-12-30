@@ -3,7 +3,7 @@
   mugshot = "mugshots/daijiangli.jpg"
   text = [
     "**PI**. Quantitative Ecologist. Interested in how global changes have and will affect ecological communities.",
-    "Assistant professor at the [Department of Botany](https://botany.wisc.edu/), University of Wisconsin-Madison"
+    "Assistant professor at the [Department of Biology](https://biology.wisc.edu/), University of Wisconsin-Madison"
   ]
   role = "Assistant professor"
   [daijiangli.social]
@@ -16,6 +16,8 @@
 
 [PuYan]
   name = "Pu Yan"
+  cite_given = "Pu"
+  cite_family = ["Yan"]
   mugshot = "mugshots/pu_yan.jpeg"
   text = [
     "**Postdoc**. Pu focuses on the impacts of environmental change on ecological communities and the consequences for ecosystem functioning. He enjoys basketball, swimming, hiking, and reading."
@@ -29,6 +31,8 @@
 
 [MingNi]
   name = "Ming Ni"
+  cite_given = "Ming"
+  cite_family = ["Ni"]
   mugshot = "mugshots/ming_ni.jpeg"
   text = [
     "**Postdoc**. Ming studies on biological invasions, plant spatial distributions and migration, and rewilding. He enjoys reading, hiking and many things."
@@ -41,6 +45,8 @@
     
 [CleberCaten]
   name = "Cleber Ten Caten"
+  cite_given = "Cleber"
+  cite_family = ["Ten Caten"]
   mugshot = "mugshots/cleber_caten.jpeg"
   text = [
     "**Postdoc**. Cleber is interested in the distribution of biodiversity patterns across geographic and environmental space."

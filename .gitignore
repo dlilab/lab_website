@@ -9,3 +9,4 @@ blogdown/
 .hugo_build.lock
 .positai
 .claude
+resources/

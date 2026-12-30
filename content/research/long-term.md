@@ -3,14 +3,11 @@ title: Long Term Change
 image: /topics/long-term.jpg
 weight: 1
 papers:
-  - Li2015Driversobservedbiotica
-  - Li2016Longtermshiftspatterns
-  - Li2017Fireexclusionclimate
-  - Li2018Homogenizationspeciescomposition
-  - Verheyen2017CombiningBiodiversityResurveys
-  - Li2019Climatedrivesloss
-  - Guralnick2020Bodysizetrends
+  - 10.1038/s41467-025-65633-y
   - nitrogenFixDiversityForestReplot
+  - Li2019Climatedrivesloss
+  - Li2018Homogenizationspeciescomposition
+  - Li2015Driversobservedbiotica
 Summary: We are interested in how global changes and species interactions shape plant communities and how plant communities have responded to global changes. To achieve this goal, a long-term perspective is needed since many ecological responses take decades to unfold.
 ---
 

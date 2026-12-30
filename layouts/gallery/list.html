@@ -1,0 +1,21 @@
+{{ partial "header.html" . }}
+
+{{ .Content }}
+
+{{ $year := "" }}
+{{ range sort site.Data.gallery.photo "date" "desc" }}
+  {{ $y := substr .date 0 4 }}
+  {{ if ne $y $year }}
+    {{ if $year }}</div>{{ end }}
+    <h2 id="{{ $y }}">{{ $y }}</h2>
+    <div class="photo-grid">
+    {{ $year = $y }}
+  {{ end }}
+  <figure>
+    {{ partial "photo.html" (dict "file" .file "alt" .alt "caption" (printf "%s: %s" .date .caption) "spec" "fill 640x480 Center jpeg q80") }}
+    <figcaption><b>{{ .date }}</b> {{ .caption }}</figcaption>
+  </figure>
+{{ end }}
+{{ if $year }}</div>{{ end }}
+
+{{ partial "footer.html" . }}

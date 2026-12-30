@@ -2,12 +2,19 @@
 <main id="content">
     <section class="container">
         {{ .Content }}
-        {{ if .Page.Params.papers }}
-        
+        {{ with .Params.papers }}
+        {{ $labLookup := partial "lab_lookup.html" $ }}
+
         <h3>Selected articles</h3>
-        
-        {{ range where .Site.Data.papers "id" "in" .Page.Params.papers }}
-            {{ partial "publications.html" . }}
+
+        {{/* Each entry is the "id" or "DOI" of a paper in data/papers.json; shown in the listed order. */}}
+        {{ range $ref := . }}
+            {{ $hits := where site.Data.papers "id" $ref }}
+            {{ if not $hits }}{{ $hits = where site.Data.papers "DOI" $ref }}{{ end }}
+            {{ if not $hits }}{{ warnf "%s: paper %q not found in data/papers.json" $.File.Path $ref }}{{ end }}
+            {{ range first 1 $hits }}
+                {{ partial "publications.html" (dict "pub" . "labLookup" $labLookup) }}
+            {{ end }}
         {{ end }}
 
         {{ end }}

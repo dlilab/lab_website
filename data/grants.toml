@@ -1,0 +1,62 @@
+# Research funding, shown at the bottom of the Research page in this order.
+# Move a grant from "current" to "past" by changing its status.
+
+[[grant]]
+  status = "current"
+  title = "CAREER: Bridging Data, AI, Theory, and Education to Advance Global Urban Biodiversity Research"
+  funder = "NSF"
+  years = "2026–2031"
+  role = "PI"
+  url = "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2542703"
+
+[[grant]]
+  status = "current"
+  title = "Collaborative Research: STAR: Insect Winners and Losers in a Variable World"
+  funder = "NSF"
+  years = "2026–2028"
+  role = "Co-PI"
+  with = "Michael Belitz"
+  url = "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2544884"
+
+[[grant]]
+  status = "current"
+  title = "Integrating Urban Biodiversity Data on Non-native Plant Species with Environmental and Socioeconomic Factors in Cities Across the Globe"
+  funder = "ESIIL"
+  years = "2025–2027"
+  role = "Lead PI"
+  with = "Myla Aronson, Benjamin Baiser, Luke Potgieter, Marc Cadotte"
+  url = "https://esiil.org/working-groups/urban-species-invasions"
+
+[[grant]]
+  status = "current"
+  title = "Collaborative Research: IntBIO: Assessing Drivers of the Nitrogen-Fixing Symbiosis at Continental Scales"
+  funder = "NSF"
+  years = "2023–2027"
+  role = "Co-PI"
+  with = "Ryan Folk (lead PI), Robert Guralnick, Claudia Solis-Lemus"
+  url = "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2550038"
+
+[[grant]]
+  status = "current"
+  title = "Collaborative Research: Phenobase: Community, infrastructure, and data for global-scale analyses of plant phenology"
+  funder = "NSF"
+  years = "2022–2027"
+  role = "Lead PI"
+  with = "Carrie Seltzer, Ellen Denny, Robert Guralnick"
+  url = "https://phenobase.org"
+
+[[grant]]
+  status = "past"
+  title = "MSA: Understanding biological invasions across spatial scales using Phylogenetic Generalized Linear Mixed Models (PGLMM)"
+  funder = "NSF"
+  years = "2022–2026"
+  role = "PI"
+  url = "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2553965"
+
+[[grant]]
+  status = "past"
+  title = "Synthesizing Global Urban Biological Invasion Knowledge (sGUBIK): Patterns, Mechanisms, and Applications"
+  funder = "iDiv"
+  years = "2022–2024"
+  role = "PI"
+  with = "Luke Potgieter"

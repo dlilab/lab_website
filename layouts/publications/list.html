@@ -5,19 +5,7 @@
 
         {{ $publications := .Site.Data.papers }}
 
-        {{/* Build "cite_given|cite_family" -> role lookup from all lab members.
-             Only entries with explicit cite_given + cite_family fields are indexed;
-             add those fields to current.toml / past.toml to register new members. */}}
-        {{ $labLookup := dict }}
-        {{ range $k, $p := (merge $.Site.Data.people.current $.Site.Data.people.past) }}
-          {{ if and (isset $p "cite_given") (isset $p "cite_family") }}
-            {{ $giv := lower $p.cite_given }}
-            {{ range $cf := $p.cite_family }}
-              {{ $key := printf "%s|%s" $giv (lower $cf) }}
-              {{ $labLookup = merge $labLookup (dict $key $p.role) }}
-            {{ end }}
-          {{ end }}
-        {{ end }}
+        {{ $labLookup := partial "lab_lookup.html" . }}
 
         {{ $allyear := newScratch }}
         {{ $idyear := newScratch }}

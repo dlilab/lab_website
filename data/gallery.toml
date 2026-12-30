@@ -1,0 +1,68 @@
+# Lab photos, shown on the Gallery page (newest first, grouped by year).
+# To add one: put the image in assets/gallery/ and add a [[photo]] entry here.
+#   date:  "YYYY-MM-DD" or "YYYY-MM"
+#   type:  "group" (the newest one is also shown on the People page), "social", or "event"
+#   alt:   short description for screen readers
+
+[[photo]]
+  file = "2026_12_labdinner.jpeg"
+  date = "2026-12-16"
+  type = "social"
+  alt = "Lab members around a restaurant table"
+  caption = "End of semester dinner with the Belitz lab."
+
+[[photo]]
+  file = "2026_02_group.jpeg"
+  date = "2026-02-06"
+  type = "group"
+  alt = "Li lab group photo, spring 2026"
+  caption = "Lab group picture of spring 2026. Left to right: Nevyn Neal, Pu Yan, Ming Ni, Daijiang Li, Cleber Ten Caten."
+
+[[photo]]
+  file = "esa_early_career.jpeg"
+  date = "2024-08"
+  type = "event"
+  alt = "ESA Early Career Fellows on stage"
+  caption = "ESA Early Career Fellows recognized at the 2024 annual meeting in Long Beach."
+
+[[photo]]
+  file = "2024_05_group.jpeg"
+  date = "2024-05-10"
+  type = "group"
+  alt = "Li lab group photo, spring 2024"
+  caption = "Last lab meeting of spring 2024. Front row left to right: Flavia Montaño, Evelin Reyes, Pablo Moreno, Grant Liu. Back row left to right: Daijiang Li, Gaurav Kandlikar, Rohit Jha, Richard Ita. Missing in the picture: Nevyn Neal, Ariel Mata."
+
+[[photo]]
+  file = "2023_12.jpeg"
+  date = "2023-12-05"
+  type = "group"
+  alt = "Li lab group photo, fall 2023"
+  caption = "Last lab meeting of fall 2023. Left to right: Pablo Moreno, Evelin Reyes, Daijiang Li, Flavia Montaño, Gaurav Kandlikar, Grant Liu, Rohit Jha."
+
+[[photo]]
+  file = "2023_12_lunch.jpeg"
+  date = "2023-12"
+  type = "social"
+  alt = "Lab members at an end of semester lunch"
+  caption = "End of semester lunch gathering. Clockwise from bottom left: Flavia Montaño, Rohit Jha, Evelin Reyes, Richard Ita, Grant Liu, Daijiang Li, Pablo Moreno, Gaurav Kandlikar."
+
+[[photo]]
+  file = "2023_07_emily.jpeg"
+  date = "2023-07"
+  type = "social"
+  alt = "Lab lunch at the end of Emily's REU summer"
+  caption = "A lab lunch to celebrate Emily's successful REU summer. Left to right: Ariel Mata, Tina Nguyen, Emily Ramos, Daijiang Li, Pablo Moreno, Evelin Reyes, Grant Liu."
+
+[[photo]]
+  file = "lab_group_2023.jpeg"
+  date = "2023-05-05"
+  type = "group"
+  alt = "Li lab group photo, spring 2023"
+  caption = "Group picture. Left to right: Ariel Mata, Sydne Martin, Tina Nguyen, Daijiang Li, Rohit Jha, Pablo Moreno, Evelin Reyes, Flavia Montaño."
+
+[[photo]]
+  file = "2023_04_swamp_tour.jpeg"
+  date = "2023-04-25"
+  type = "event"
+  alt = "Airboat swamp tour in Louisiana"
+  caption = "Louisiana swamp tour with air boat during the Phenobase project annual meeting at LSU."
