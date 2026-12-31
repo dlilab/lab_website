@@ -1,0 +1,4 @@
+# Overrides the Hugo version set on the Netlify website.
+# Use the same version as on your computer: blogdown::hugo_version()
+[build.environment]
+  HUGO_VERSION = "0.147.8"

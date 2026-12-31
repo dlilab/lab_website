@@ -1,5 +1,6 @@
 ---
 title: "Join us!"
+description: How to join the Li Lab at the University of Wisconsin-Madison as a graduate student, postdoc, or undergraduate.
 disable_comments: true
 date: "2025-08-25"
 ---

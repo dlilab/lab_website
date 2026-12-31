@@ -1,5 +1,6 @@
 ---
 Title: "Publications"
+description: Publications from the Li Lab on community ecology, biodiversity, phenology, and statistical methods.
 disable_mathjax: true
 disable_highlight: true
 disable_comments: true

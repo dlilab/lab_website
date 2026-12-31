@@ -7,11 +7,13 @@
 
 {{ partial "disqus.html" . }}
 
-<script src="//yihui.org/js/math-code.js"></script>
+{{- /* math support, only for pages with math: `$x$` or `$$x$$` in backticks, or plain $$x$$ */ -}}
+{{ if findRE `<code>\$|\$\$` .Content 1 }}
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils/js/math-code.min.js"></script>
+<script async src="https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+{{ end }}
 
-<script src="//yihui.org/js/external-link.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils/js/external-link.min.js"></script>
 
-<script async src="//mathjax.rstudio.com/latest/MathJax.js?config=TeX-MML-AM_CHTML"></script>
-
-<script async src="//yihui.org/js/center-img.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/@xiee/utils/js/center-img.min.js"></script>
 {{ partial "lightbox.html" . }}

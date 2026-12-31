@@ -1,0 +1,14 @@
+{{- /* Netlify shows this page for any address that does not exist. */ -}}
+{{ partial "header.html" . }}
+
+<p>Sorry, there is no page at this address. It may have moved or been renamed. You could try one of these:</p>
+
+<ul>
+{{ range site.Menus.main }}
+  <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+{{ end }}
+</ul>
+
+<p>If a link on this website brought you here, please <a href="https://github.com/dlilab/lab_website/issues">let us know</a>.</p>
+
+{{ partial "footer.html" . }}

@@ -39,6 +39,7 @@ static/
 layouts/          # Hugo templates (override theme defaults)
 themes/hugo-ivy/  # Base theme (git submodule)
 config.toml       # Site-wide settings
+netlify.toml      # Hugo version used by Netlify
 ```
 
 ---
@@ -188,6 +189,20 @@ Extended description (optional).
 ```
 
 Place the topic image in `static/topics/`. Each item in `papers` is the `id` or `DOI` of an entry in `data/papers.json`; papers appear in the order listed (up to 5 is a good number).
+
+---
+
+### Page settings
+
+To set the sentence search engines show for a page, add a `description:` line to the front matter at the top of the page (default: `Summary`, or the start of the page).
+
+For math, put it in backticks: `` `$x^2$` `` in a sentence, `` `$$x^2$$` `` on its own line. MathJax is loaded only on pages with math.
+
+---
+
+### Change the colors
+
+All colors are set at the top of `static/css/custom.css`. The site follows each visitor's day/night setting: colors under "day" have a night value in the `prefers-color-scheme: dark` block right below, so change both. In the rest of the file, use the variables (e.g. `var(--color-text)`) instead of fixed colors like `black` or `white`.
 
 ---
 

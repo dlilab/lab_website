@@ -1,5 +1,6 @@
 ---
 title: Homepage
+description: The Li Lab at the University of Wisconsin-Madison studies ecological communities, biodiversity, and plant phenology in a changing world.
 date: '2024-01-19'
 disable_mathjax: true
 disable_highlight: true

@@ -1,3 +1,7 @@
+{{- /* Text for search engines: "description" or "Summary" in the front matter, else the start of the page. */ -}}
+{{ with or .Description .Params.summary (.Plain | htmlUnescape | truncate 160) }}
+<meta name="description" content="{{ strings.TrimSpace . }}">
+{{ end }}
 <link rel="stylesheet" href="{{ "/css/custom.css" | relURL }}" />
 <script src="https://kit.fontawesome.com/6f032004ca.js" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="{{ "/css/academicons.css" | relURL }}"  media="all"/>
@@ -8,7 +12,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
 <meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181c" media="(prefers-color-scheme: dark)">
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ .Site.Params.googleAnalyticsID }}"></script>
@@ -20,6 +25,7 @@
   gtag('config', '{{ .Site.Params.googleAnalyticsID }}');
 </script>
 
+{{ if or (eq .Section "publications") .Params.papers }}
 <!-- Altmetric javascript -->
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 <script>
@@ -31,3 +37,4 @@ document.addEventListener('click', function(e) {
 
 <!-- Dimensions javascript -->
 <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+{{ end }}

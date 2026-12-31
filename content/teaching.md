@@ -1,5 +1,6 @@
 ---
 Title: Teaching
+description: Courses and workshops taught by Daijiang Li in ecology, biology, and data science.
 date: '2026-12-30'
 ---
 
